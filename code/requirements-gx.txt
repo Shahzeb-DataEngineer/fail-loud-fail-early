@@ -1,0 +1,8 @@
+# Great Expectations baseline only (gx_baseline.py, build_gx_profiles.py,
+# run_gx_shard.py). Originally run in a separate venv; pins below are the
+# versions that produced results/gx_results.csv.
+great_expectations==1.24.0
+numpy==2.5.3
+pandas==3.0.6
+pyarrow==25.0.1
+scipy==1.18.1

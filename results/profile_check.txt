@@ -1,0 +1,29 @@
+=== nyc_taxi ===
+full ref rows: 2964624, cols: 19
+sample rows: 200000
+max KS(numeric sample vs full): 0.0133
+max TV(categorical sample vs full): 0.0000
+top correlated pairs:
+  fare_amount x total_amount: rho=0.979
+  mta_tax x improvement_surcharge: rho=0.909
+  trip_distance x total_amount: rho=0.860
+  trip_distance x fare_amount: rho=0.859
+  tip_amount x total_amount: rho=0.723
+mild-band candidates: [('mta_tax', 'congestion_surcharge', np.float64(0.624)), ('total_amount', 'Airport_fee', np.float64(0.622)), ('fare_amount', 'tip_amount', np.float64(0.607)), ('improvement_surcharge', 'congestion_surcharge', np.float64(0.597)), ('trip_distance', 'tip_amount', np.float64(0.589))]
+
+compute_profile on sample: 0.9s
+
+=== citibike ===
+full ref rows: 1888085, cols: 10
+sample rows: 200000
+max KS(numeric sample vs full): 0.0131
+max TV(categorical sample vs full): 0.0338
+top correlated pairs:
+  start_lat x end_lat: rho=0.913
+  start_lng x end_lng: rho=0.828
+  end_lat x end_lng: rho=0.284
+  start_lat x start_lng: rho=0.280
+  start_lat x end_lng: rho=0.257
+mild-band candidates: [('end_lat', 'end_lng', np.float64(0.284)), ('start_lat', 'start_lng', np.float64(0.28)), ('start_lat', 'end_lng', np.float64(0.257)), ('start_lng', 'end_lat', np.float64(0.256))]
+
+compute_profile on sample: 0.3s
