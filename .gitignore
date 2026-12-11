@@ -1,0 +1,13 @@
+# Downloaded datasets (see data/README.md) -- not redistributed
+data/*
+!data/README.md
+# Generated locally
+figures/
+results/*.pkl
+results/benchmark_log.txt
+results/per_fault_table.tex
+results/results_summary_rev.md
+results/cluster_bootstrap_recomputed.csv
+.venv/
+__pycache__/
+*.pyc
